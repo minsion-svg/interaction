@@ -1,0 +1,340 @@
+header {
+    width: 100%;
+    position: relative;
+    text-align: center;
+    margin-bottom: 20vw;
+}
+
+header .hero-bg {
+    position: relative;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+}
+
+header .hero-inner {
+    position: absolute;
+    top: 13%;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 5.2vw;
+    box-sizing: border-box;
+}
+
+header .main-logo {
+    font-size: 12vw;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-bottom: 20vw;
+}
+
+header .hero-quote {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 2.7vw;
+    font-weight: 400;
+    line-height: 1.45;
+    margin-bottom: 6.5vw;
+}
+
+header .hero-desc {
+    font-size: 1.3vw;
+    font-weight: 300;
+    letter-spacing: -0.08em;
+    line-height: 1.85;
+    margin-bottom: 6.5vw;
+}
+
+header .hero-subtitle {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 2.3vw;
+    font-weight: 400;
+    margin-bottom: 6.5vw;
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+header .hero-subtitle:hover {
+    transform: scale(1.08);
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.75), 0 0 15px rgba(160, 210, 255, 0.45);
+}
+
+header .hero-visual {
+    position: absolute;
+    bottom: -3%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44%;
+    z-index: 2;
+}
+
+header .hero-visual .helmet-img {
+    width: 100%;
+    height: auto;
+}
+
+header .hero-star {
+    position: absolute;
+    bottom: -8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55%;
+    z-index: 2;
+    transition: filter 0.4s ease;
+}
+
+header .hero-star:hover {
+    filter: drop-shadow(0 0 5px rgba(143, 147, 181, 0.75)) drop-shadow(0 0 15px rgba(8, 13, 17, 0.45));
+}
+
+header .hero-star img {
+    width: 100%;
+    height: auto;
+}
+
+main .story-section {
+    padding: 8vw 0 80px;
+}
+
+main .story-section .story-banner {
+    width: 100%;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+main .story-section .story-banner .story-bg {
+    width: 100%;
+    height: 48vw;
+    min-height: 360px;
+    max-height: 620px;
+    object-fit: cover;
+}
+
+main .story-section .story-banner .story-auggie {
+    width: 14%;
+    min-width: 150px;
+    max-width: 240px;
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    transition: bottom 0.35s ease
+}
+
+main .story-section .story-banner .story-auggie:hover {
+    animation: none;
+    bottom: 18px;
+    transform: translateX(-50%) translateY(-10px) scale(1.04);
+}
+
+main .story-section .story-banner .section-container {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 40px;
+}
+
+main .story-section .story-banner .story-caption {
+    width: 45%;
+    font-size: 1.3vw;
+    font-weight: 300;
+    letter-spacing: -0.08em;
+    line-height: 1.85;
+    text-align: right;
+}
+
+main .story-section .episode-list {
+    width: 100%;
+    display: flex;
+    gap: 1.6vw;
+    overflow-x: auto;
+    padding: 20px 5.2vw;
+    box-sizing: border-box;
+}
+
+main .story-section .episode-list,
+main .characters-section .character-marquee {
+    scrollbar-width: none;
+}
+
+main .star-divider {
+    width: 100%;
+    padding: 0 5.2vw;
+    box-sizing: border-box;
+    margin: 40px 0 90px;
+}
+
+main .star-divider img {
+    width: 100%;
+    height: auto;
+    transition: filter 0.4s ease;
+}
+
+main .star-divider:hover img {
+    filter: drop-shadow(0 0 5px rgba(143, 147, 181, 0.75)) drop-shadow(0 0 15px rgba(8, 13, 17, 0.45));
+}
+
+
+main .characters-section {
+    padding-bottom: 140px;
+}
+
+main .characters-section .section-title {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 2.3vw;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+main .characters-section .character-marquee {
+    width: 100%;
+}
+
+main .characters-section .character-list {
+    width: 100%;
+    display: flex;
+    gap: 1.6vw;
+    overflow-x: auto;
+    padding: 20px 5.2vw;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+
+main .characters-section .character-list::-webkit-scrollbar {
+    display: none;
+}
+
+main .characters-section .character-list {
+    display: flex;
+    gap: 1.6vw;
+}
+
+main .quotes-section {
+    padding-bottom: 160px;
+}
+
+main .quotes-section .quote-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 1.6vw;
+
+}
+
+main .ending-section {
+    position: relative;
+    overflow: hidden;
+    padding: 4vw 0 42vw;
+    /* 기존 여백 20vw + 푸터가 올라올 자리 22vw 확보 */
+    text-align: center;
+}
+
+main .ending-section .ending-bg {
+    position: absolute;
+    top: 28vw;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    z-index: 0;
+}
+
+main .ending-section .section-container {
+    z-index: 1;
+}
+
+main .ending-section .ending-title {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 3.6vw;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 10vw;
+}
+
+main .ending-section .collage-visual {
+    width: 78%;
+    margin: 0 auto;
+}
+
+main .ending-section .collage-visual .collage-img {
+    width: 100%;
+    height: auto;
+}
+
+main .ending-section .collage-visual .collage-mo {
+    display: none;
+}
+
+main .ending-section .ending-bottom {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 6.8vw;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 3vw 0 3.5vw;
+}
+
+main .ending-section .ending-bottom .small-a {
+    font-size: 0.45em;
+    font-weight: 500;
+    margin-right: 0.15em;
+}
+
+main .ending-section .ending-desc {
+    font-size: 1.3vw;
+    font-weight: 300;
+    letter-spacing: -0.08em;
+    line-height: 1.9;
+}
+
+.site-footer {
+    height: 22vw;
+    margin-top: -22vw;
+    /* 엔딩 섹션 하단 별 배경 위로 쏙 올라오게 겹침 */
+    padding: 10vw 0 6vw;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.site-footer .footer-inner {
+    width: 100%;
+    padding: 0 5.2vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.site-footer .footer-message {
+    font-family: 'SchoolSafetyNotification', sans-serif;
+    font-size: 2vw;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.site-footer .footer-menu {
+    display: flex;
+    gap: 36px;
+    font-size: 14px;
+    letter-spacing: -0.08em;
+    font-weight: 300;
+    color: var(--color-white);
+}
+
+.site-footer .footer-menu li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.site-footer .footer-menu li:hover {
+    color: var(--color-text-sub);
+}
+
+.site-footer .footer-inner .footer-nav {
+    transform: translateY(25px);
+}

@@ -1,0 +1,79 @@
+@keyframes starZoomFix {
+    0% {
+        transform: translateX(-50%) scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: translateX(-50%) scale(1.03);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(-50%) scale(1);
+        opacity: 0.8;
+    }
+}
+
+@keyframes helmetFloat {
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-13px);
+    }
+}
+
+@keyframes auggieSway {
+    0% {
+        transform: translateX(-50%) rotate(-4deg);
+    }
+
+    50% {
+        transform: translateX(-50%) rotate(4deg);
+    }
+
+    100% {
+        transform: translateX(-50%) rotate(-4deg);
+    }
+}
+
+@keyframes collageFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+header .hero-star {
+    animation: starZoomFix 3s ease-in-out infinite;
+}
+
+header .hero-visual {
+    animation: helmetFloat 2.6s ease-in-out infinite;
+}
+
+main .story-section .story-banner .story-auggie {
+    animation: auggieSway 2.4s ease-in-out infinite;
+}
+
+main .ending-section .collage-visual {
+    animation: collageFloat 3.2s ease-in-out infinite;
+}
+
+main .ending-section .ending-bottom {
+    transition: transform 0.35s ease, text-shadow 0.35s ease;
+}
+
+main .ending-section .ending-bottom:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.7), 0 0 24px rgba(160, 210, 255, 0.45);
+}

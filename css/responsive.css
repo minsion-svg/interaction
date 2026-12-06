@@ -1,0 +1,332 @@
+@media (max-width: 767px) {
+
+    body {
+        word-break: keep-all;
+    }
+
+    .section-container {
+        padding: 0 5.1vw;
+    }
+
+    header {
+        margin-bottom: 40vw;
+    }
+
+    header .hero-bg {
+        height: 185vw;
+        object-fit: cover;
+        object-position: center bottom;
+    }
+
+    header .hero-inner {
+        padding: 0 5.1vw;
+    }
+
+    header .main-logo {
+        font-size: 16vw;
+    }
+
+    header .hero-quote {
+        font-size: 4.3vw;
+        line-height: 1.5;
+        margin-bottom: 8.5vw;
+    }
+
+    header .hero-desc {
+        width: 61%;
+        margin: 0 auto 12vw;
+        font-size: 3.1vw;
+        line-height: 1.9;
+    }
+
+    header .hero-desc br {
+        display: none;
+    }
+
+    header .hero-subtitle {
+        font-size: 4vw;
+        margin-bottom: 0;
+    }
+
+    header .hero-visual {
+        width: 48%;
+    }
+
+    header .hero-star {
+        width: 65%;
+        bottom: -8.5%;
+    }
+
+    main .story-section {
+        padding: 5.1vw 0 10.2vw;
+    }
+
+    main .story-section .story-banner {
+        margin-bottom: 11.5vw;
+    }
+
+    main .story-section .story-banner .story-bg {
+        height: 82vw;
+    }
+
+    main .story-section .story-banner .story-auggie {
+        width: 20%;
+        min-width: 0;
+        bottom: 17.3vw;
+    }
+
+    main .story-section .story-banner .story-auggie:hover {
+        bottom: 19vw;
+    }
+
+    main .story-section .story-banner .section-container {
+        padding: 9.2vw 5.1vw 0;
+    }
+
+    main .story-section .story-banner .story-caption {
+        width: 70%;
+        font-size: 3.1vw;
+        line-height: 1.9;
+    }
+
+    main .story-section .episode-list {
+        gap: 2.8vw;
+        padding: 3.1vw 5.1vw;
+    }
+
+    main .story-section .episode-list .episode-card {
+        border-radius: 9px;
+    }
+
+    main .story-section .episode-list .episode-card .episode-border {
+        top: 2vw;
+        left: 2vw;
+        right: 2vw;
+        bottom: 2vw;
+        border-radius: 9px;
+    }
+
+    main .story-section .episode-list .episode-card .episode-overlay {
+        left: 0;
+        bottom: 0;
+        padding: 5.7vw;
+    }
+
+    main .story-section .episode-list .episode-card .episode-title {
+        font-size: 4.7vw;
+        margin-bottom: 2vw;
+    }
+
+    main .story-section .episode-list .episode-card .episode-overlay .btn-more {
+        font-size: 3.1vw;
+    }
+
+    main .story-section .episode-list .episode-card .episode-overlay .btn-more .btn-star {
+        font-size: 3.1vw;
+    }
+
+    main .star-divider {
+        padding: 0 5.1vw;
+        margin: 6.1vw 0 11.5vw;
+    }
+
+    main .characters-section {
+        padding-bottom: 20.4vw;
+    }
+
+    main .characters-section .section-title {
+        font-size: 4vw;
+        margin-bottom: 2vw;
+    }
+
+    main .characters-section .character-list {
+        gap: 2.8vw;
+        padding: 3.1vw 5.1vw;
+    }
+
+
+    main .characters-section .character-card {
+        width: 38vw;
+        height: 55vw;
+        min-width: 0;
+        min-height: 0;
+        border-radius: 9px;
+    }
+
+    main .character-marquee .character-card .card-border {
+        top: 2vw;
+        left: 2vw;
+        right: 2vw;
+        bottom: 2vw;
+        border-radius: 9px;
+    }
+
+    main .characters-section .character-card .card-sparkle {
+        top: 3.5vw;
+        right: 4.3vw;
+        font-size: 3.1vw;
+    }
+
+    main .characters-section .character-card .character-info {
+        left: 4.5vw;
+        right: 4.5vw;
+        bottom: 4.8vw;
+    }
+
+    main .characters-section .character-card .character-name {
+        font-size: 4.7vw;
+        margin-bottom: 2vw;
+        line-height: 1.3;
+    }
+
+    main .characters-section .character-card .character-desc {
+        font-size: 3.1vw;
+        line-height: 1.6;
+    }
+
+    main .quotes-section {
+        padding-bottom: 22.9vw;
+    }
+
+    main .quotes-section .precept-box {
+        padding: 17.3vw 15vw;
+        border-radius: 9px;
+        margin-bottom: 2.8vw;
+    }
+
+    main .quotes-section .precept-box .precept-border {
+        top: 2vw;
+        left: 2vw;
+        right: 2vw;
+        bottom: 2vw;
+        border-radius: 9px;
+    }
+
+    main .quotes-section .corner-star {
+        font-size: 3.1vw;
+    }
+
+    main .quotes-section .precept-box .top-right {
+        top: 4.1vw;
+        right: 5.5vw;
+    }
+
+    main .quotes-section .precept-box .bottom-left {
+        bottom: 4.1vw;
+        left: 5.5vw;
+    }
+
+    main .quotes-section .precept-box .precept-label {
+        font-size: 3.1vw;
+        margin-bottom: 4.6vw;
+    }
+
+    main .quotes-section .precept-box .precept-text {
+        font-size: 4.9vw;
+    }
+
+    main .quotes-section .quote-grid {
+        gap: 2.8vw;
+    }
+
+    main .quotes-section .quote-card {
+        width: 48.4%;
+        padding: 10.7vw 7vw;
+        border-radius: 9px;
+    }
+
+    main .quotes-section .quote-card .quote-border {
+        top: 2vw;
+        left: 2vw;
+        right: 2vw;
+        bottom: 2vw;
+        border-radius: 9px;
+    }
+
+    main .quotes-section .quote-card .top-right {
+        top: 3.3vw;
+        right: 3.8vw;
+    }
+
+    main .quotes-section .quote-card .quote-text {
+        font-size: 3.3vw;
+        margin-bottom: 4.1vw;
+    }
+
+    main .quotes-section .quote-card .quote-text br {
+        display: none;
+    }
+
+    main .quotes-section .quote-card .quote-author {
+        font-size: 3.1vw;
+    }
+
+    /* 5. 섹션 4: 엔딩 & 푸터 */
+    main .ending-section {
+        padding: 2.5vw 0 65vw;
+        /* 기존 여백 22.9vw + 모바일 푸터 자리 42vw 확보 */
+    }
+
+    main .ending-section .ending-bg {
+        top: 60vw;
+    }
+
+    main .ending-section .ending-title {
+        font-size: 5.2vw;
+        line-height: 1.8;
+        margin-bottom: 18vw;
+    }
+
+    main .ending-section .collage-visual .collage-img {
+        display: none;
+    }
+
+    main .ending-section .collage-visual .collage-mo {
+        display: block;
+        width: 100%;
+    }
+
+    main .ending-section .ending-bottom {
+        font-size: 11.5vw;
+        margin: 11.2vw 0 7.1vw;
+    }
+
+    main .ending-section .ending-desc {
+        width: 45%;
+        margin: 0 auto;
+        font-size: 3.1vw;
+        line-height: 1.85;
+    }
+
+    main .ending-section .ending-desc br {
+        display: none;
+    }
+
+    .site-footer {
+        height: 42vw;
+        margin-top: -42vw;
+        padding: 10.2vw 0 7.1vw;
+    }
+
+    .site-footer .footer-inner {
+        padding: 0 5.1vw;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-footer .footer-message {
+        font-size: 4.4vw;
+        line-height: 1.4;
+    }
+
+    .site-footer .footer-inner .footer-nav {
+        margin-left: auto;
+        transform: none;
+        margin-top: 7.1vw;
+    }
+
+    .site-footer .footer-menu {
+        gap: 5.1vw;
+        font-size: 3.1vw;
+    }
+}
