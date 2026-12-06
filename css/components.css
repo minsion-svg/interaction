@@ -308,3 +308,8 @@ main .quotes-section .precept-box:hover .corner-star,
 main .quotes-section .quote-card:hover .corner-star {
     transform: rotate(-45deg) scale(1.1);
 }
+
+main .ending-section .ending-bottom:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.7), 0 0 24px rgba(160, 210, 255, 0.45);
+}
